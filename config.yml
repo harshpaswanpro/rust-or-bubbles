@@ -1,0 +1,16 @@
+# An iron-air battery is charged in six hours of sun. Every day it must make ten plates of iron out of rust.
+job: 10              # plates of iron that the night needs
+plates: [11, 12, 13, 14, 15, 16, 18, 20, 23, 26, 30]
+hours: 6             # hours of sun for charging
+limit: 0.6           # my guess: share of its rust that a plate can turn to iron in one hour, at the very most
+start: 0.05          # my guess: how easily hydrogen starts, against iron, on a fresh plate
+tafel: 0.052         # volts. The usual slope for both reactions (120 mV for ten times more current)
+speed: 0.2           # my guess: how fast rust turns to iron without extra voltage
+volt: 1.45           # volts for charging before the extra voltage of the iron plate
+wire: 0.06           # volts lost in the cell at the current that fills a plate in six hours
+out: 0.85            # volts that come back at night
+price: 3             # rupees for one kWh of solar power
+battery: 2500        # rupees for one kWh of battery
+year: 0.15           # share of the battery price to pay every year
+days: 330            # charging days in a year
+steps: 360

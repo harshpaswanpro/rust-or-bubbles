@@ -7,7 +7,7 @@ let best = 11; for (let n = 11; n <= 30; n++) if (get(n).cost < get(best).cost) 
 const still = (n, h) => { const p = get(n).path, k = Math.min(p.length - 1, Math.max(0, n0(h / 6 * p.length) - 1)); return { plates: n, hour: h, iron: h ? p[k][0] : 0, gas: h ? p[k][1] : 0 } }
 play({
   repo: 'rust-or-bubbles', world: field, look: { exposure: .82, bloom: .12, threshold: 1.6, vignette: .25 }, env: .55, bakeAt: [0, 9, 8], first: { ...still(16, 5.2), gas: .4, iron: .5, now: true }, replay: 'Build a battery',
-  views: { intro: t => t ? [[-10, 6, 19], [-1.2, -1.4, 0], 50] : [[-11.5, 4.6, 12.5], [-5.6, 2.9, 0], 48], play: t => t ? [[-13, 11.5, 31], [-1.2, -6.6, 0], 50] : [[-9.2, 6.4, 14.6], [-.7, .55, 0], 46], story: t => t ? [[-10.5, 6.6, 22], [-.9, -3.6, 0], 50] : [[-8, 5.6, 16], [3.9, 2.5, 0], 46] },
+  views: { intro: t => t ? [[-10, 6, 19], [-1.2, -1.4, 0], 50] : innerWidth / innerHeight < 1.5 ? [[-13.5, 6.2, 19], [-8.6, -.2, 0], 50] : [[-11.5, 4.6, 12.5], [-5.6, 2.9, 0], 48], play: t => t ? [[-13, 11.5, 31], [-1.2, -6.6, 0], 50] : [[-9.2, 6.4, 14.6], [-.7, .55, 0], 46], story: t => t ? [[-10.5, 6.6, 22], [-.9, -3.6, 0], 50] : [[-8, 5.6, 16], [3.9, 2.5, 0], 46] },
   game(api) {
     let n = 11, tries = 0, me = 0, low = null; const ok = []
     const dial = on => {
